@@ -1,3 +1,4 @@
+#Thubmblify-AI Thubnail Generator
 # Pixels - Animated SaaS App Template
 
 Pixels is a dark-themed SaaS template with using smooth Framer Motion animations and pink color theme, crafted for startups and modern products that want a bold and unique look with modern webite design.
